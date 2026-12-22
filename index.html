@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>OneForAll Launcher</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="16d25abf-38f4-43f0-8ece-34d392bead7a" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap">
+<style>
+.bg{background:linear-gradient(rgba(14,18,48,.62),rgba(14,18,48,.62)),url(./assets/6e5b697a55df8a9707dfa430832f4491.png) center/cover fixed #17122b}
+body{margin:0;background:#17122b}
+a{color:#c9b3ff}a:hover{color:#ffd45c}
+button:focus-visible,a:focus-visible{outline:2px solid #ffd45c;outline-offset:2px}
+</style>
+</helmet>
+<div class="bg" style="min-height: 100%; color: #f6f3ff; font-family: Poppins, system-ui, sans-serif">
+<div style="max-width: 1180px; margin: 0 auto; padding: 24px; box-sizing: border-box">
+  <header style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid #3b315f; padding-bottom: 12px">
+<div style="display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 13px; line-height: 1.3"><span aria-hidden="true" style="width: 60px; height: 60px; margin: -10px; transform: scale(.55); background: url(./assets/ed04a0a46447696c255ec78639878adf.png) 0 -177px"></span><span>OneForAll<br>Launcher</span></div>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; font-size: 14px"><a href="#" style="text-decoration: none; padding: 8px 10px; border-radius: 8px; background: #221b3d">Home</a><a href="https://github.com/OneForAllLauncher/OneForAllLauncher/releases" target="_blank" rel="noopener" style="text-decoration: none; color: #fff; padding: 12px 10px; ">Downloads</a><a href="https://github.com/OneForAllLauncher/OneForAllLauncher/blob/main/docs/installation-troubleshooting.md" target="_blank" rel="noopener" style="text-decoration: none; color: #fff; padding: 12px 10px; ">FAQ</a><a href="https://oneforall.tailbdaf19.ts.net:8443/" target="_blank" rel="noopener" style="text-decoration: none; color: #fff; padding: 12px 10px; ">Account</a><a href="https://discord.com/invite/xByhcV7RwR" target="_blank" rel="noopener" style="text-decoration: none; color: #fff; padding: 12px 10px; margin-left: 16px">Discord</a><a href="https://github.com/OneForAllLauncher/OneForAllLauncher" target="_blank" rel="noopener" style="text-decoration: none; color: #fff; padding: 12px 10px; ">GitHub</a></nav>
+</header>
+
+  <main style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding: 56px 0">
+    <section style="flex: 1 1 360px">
+      <h1 style="margin: 0; font-size: 52px; line-height: 1.1; font-weight: 700">Play with any account, from one launcher.</h1>
+      <p style="margin: 24px 0 32px; font-size: 17px; line-height: 1.7; color: #c8c1e0">OneForAll Launcher is a fork of OneClient that adds standalone offline accounts without requiring Microsoft sign-in, plus support for OneForAll, Ely.by, and custom authentication servers.</p>
+      <a href="https://github.com/OneForAllLauncher/OneForAllLauncher/releases" style="display: inline-block; background: #b794ff; color: #17122b; font-weight: 600; text-decoration: none; padding: 16px 28px; border-radius: 10px">Download for Windows</a> <a href="https://github.com/OneForAllLauncher/OneForAllLauncher" target="_blank" rel="noopener" style="display: inline-block; padding: 16px 12px">View on GitHub</a>
+    </section>
+
+    <section aria-label="Account manager demo" style="flex: 1 1 520px; min-width: 0; background: #000; border: 1px solid #333; border-radius: 8px; padding: 24px">
+<h2 style="margin: 0 0 20px; font-size: 19px">Accounts</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<div role="img" aria-label="Skin of the active account" style="margin-left: 9px; width: 96px; height: 158px; border: 1px solid #333; border-radius: 6px; background: url(./assets/ed04a0a46447696c255ec78639878adf.png) {{ skin }} 0, #141414"></div>
+<div style="flex: 1 1 250px"><div style="font-size: 10px; color: #bbb">ACTIVE ACCOUNT</div><div style="font-size: 16px; font-weight: 600">{{ name }}</div><div style="font-size: 11px; color: #bbb; margin-bottom: 8px">{{ type }}</div>
+<div style="display: flex; flex-wrap: wrap; gap: 5px"><button type="button" onClick="{{ a0 }}" style="font: inherit; font-size: 12px; padding: 6px 9px; border-radius: 6px; cursor: pointer; border: 1px solid #b18cff; background: #b18cff; color: #140c26">Add Microsoft</button><button type="button" onClick="{{ a1 }}" style="font: inherit; font-size: 12px; padding: 6px 9px; border-radius: 6px; cursor: pointer; border: 1px solid #2c2c2c; background: #141414; color: #fff">Add offline</button><button type="button" onClick="{{ a2 }}" style="font: inherit; font-size: 12px; padding: 6px 9px; border-radius: 6px; cursor: pointer; border: 1px solid #2c2c2c; background: #141414; color: #fff">Add Ely.by</button><button type="button" onClick="{{ a3 }}" style="font: inherit; font-size: 12px; padding: 6px 9px; border-radius: 6px; cursor: pointer; border: 1px solid #b18cff; background: #b18cff; color: #140c26">Add OneForAll</button><button type="button" onClick="{{ a4 }}" style="font: inherit; font-size: 12px; padding: 6px 9px; border-radius: 6px; cursor: pointer; border: 1px solid #2c2c2c; background: #141414; color: #fff">Add custom</button><button type="button" onClick="{{ a5 }}" style="font: inherit; font-size: 12px; padding: 6px 9px; border-radius: 6px; cursor: pointer; border: 1px solid #2c2c2c; background: #141414; color: #fff">Add Minecraft Token</button></div></div></div>
+<h3 style="margin: 24px 0 8px; font-size: 11px; font-weight: 500">YOUR ACCOUNTS</h3>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<button type="button" onClick="{{ p0 }}" style="display: flex; align-items: center; gap: 10px; text-align: left; padding: 7px 12px 7px 8px; border-radius: 8px; border: 1px solid {{ b0 }}; background: #000; color: #fff; font: inherit; cursor: pointer"><span style="flex: none; width: 19px; height: 19px; background: url(./assets/ed04a0a46447696c255ec78639878adf.png) -0px -158px"></span><span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">liywy <sc-if value="{{ d0 }}"><span style="font-size: 9px; color: #c3a8ff; border: 1px solid #6e56a8; border-radius: 9px; padding: 0 6px">⊘ Default</span></sc-if></span><span style="display: block; font-size: 10px; color: #bbb; overflow-wrap: anywhere">Microsoft · ea0e9e55-8d49-4bb7-a0cc-b2e293a3ce6f</span></span><span style="display: flex; gap: 14px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="0.35" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></span></button>
+<button type="button" onClick="{{ p1 }}" style="display: flex; align-items: center; gap: 10px; text-align: left; padding: 7px 12px 7px 8px; border-radius: 8px; border: 1px solid {{ b1 }}; background: #000; color: #fff; font: inherit; cursor: pointer"><span style="flex: none; width: 19px; height: 19px; background: url(./assets/ed04a0a46447696c255ec78639878adf.png) -19px -158px"></span><span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">Liw <sc-if value="{{ d1 }}"><span style="font-size: 9px; color: #c3a8ff; border: 1px solid #6e56a8; border-radius: 9px; padding: 0 6px">⊘ Default</span></sc-if></span><span style="display: block; font-size: 10px; color: #bbb; overflow-wrap: anywhere">Offline · 7ed62dcb-01a2-3b32-b38c-7c61dc7f56b0</span></span><span style="display: flex; gap: 14px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></span></button>
+<button type="button" onClick="{{ p2 }}" style="display: flex; align-items: center; gap: 10px; text-align: left; padding: 7px 12px 7px 8px; border-radius: 8px; border: 1px solid {{ b2 }}; background: #000; color: #fff; font: inherit; cursor: pointer"><span style="flex: none; width: 19px; height: 19px; background: url(./assets/ed04a0a46447696c255ec78639878adf.png) -38px -158px"></span><span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">WholeLottaLiw <sc-if value="{{ d2 }}"><span style="font-size: 9px; color: #c3a8ff; border: 1px solid #6e56a8; border-radius: 9px; padding: 0 6px">⊘ Default</span></sc-if></span><span style="display: block; font-size: 10px; color: #bbb; overflow-wrap: anywhere">Ely.by · f7572cc9-cbe4-4724-97d6-73a50ff1f3ff</span></span><span style="display: flex; gap: 14px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="0.35" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></span></button>
+<button type="button" onClick="{{ p3 }}" style="display: flex; align-items: center; gap: 10px; text-align: left; padding: 7px 12px 7px 8px; border-radius: 8px; border: 1px solid {{ b3 }}; background: #000; color: #fff; font: inherit; cursor: pointer"><span style="flex: none; width: 19px; height: 19px; background: url(./assets/ed04a0a46447696c255ec78639878adf.png) -19px -158px"></span><span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">liwwyy <sc-if value="{{ d3 }}"><span style="font-size: 9px; color: #c3a8ff; border: 1px solid #6e56a8; border-radius: 9px; padding: 0 6px">⊘ Default</span></sc-if></span><span style="display: block; font-size: 10px; color: #bbb; overflow-wrap: anywhere">OneForAll · a51b2be0-fc30-4fa6-98d9-fe3014ce4d12</span></span><span style="display: flex; gap: 14px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></span></button>
+<button type="button" onClick="{{ p4 }}" style="display: flex; align-items: center; gap: 10px; text-align: left; padding: 7px 12px 7px 8px; border-radius: 8px; border: 1px solid {{ b4 }}; background: #000; color: #fff; font: inherit; cursor: pointer"><span style="flex: none; width: 19px; height: 19px; background: url(./assets/ed04a0a46447696c255ec78639878adf.png) -57px -158px"></span><span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">codex <sc-if value="{{ d4 }}"><span style="font-size: 9px; color: #c3a8ff; border: 1px solid #6e56a8; border-radius: 9px; padding: 0 6px">⊘ Default</span></sc-if></span><span style="display: block; font-size: 10px; color: #bbb; overflow-wrap: anywhere">Custom · bec07c90-1fee-5980-809f-f7e755fed653</span></span><span style="display: flex; gap: 14px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="0.35" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></span></button>
+<button type="button" onClick="{{ p5 }}" style="display: flex; align-items: center; gap: 10px; text-align: left; padding: 7px 12px 7px 8px; border-radius: 8px; border: 1px solid {{ b5 }}; background: #000; color: #fff; font: inherit; cursor: pointer"><span style="flex: none; width: 19px; height: 19px; background: url(./assets/ed04a0a46447696c255ec78639878adf.png) -0px -158px"></span><span style="flex: 1; min-width: 0"><span style="display: block; font-size: 12px; font-weight: 600">liywy <sc-if value="{{ d5 }}"><span style="font-size: 9px; color: #c3a8ff; border: 1px solid #6e56a8; border-radius: 9px; padding: 0 6px">⊘ Default</span></sc-if></span><span style="display: block; font-size: 10px; color: #bbb; overflow-wrap: anywhere">Minecraft Token · ef8355dc-9774-55c6-bfe9-7b0e6f6c28e5</span></span><span style="display: flex; gap: 14px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3c-6 6-6 12 0 18c6-6 6-12 0-18"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4d4d4" stroke-width="2" opacity="1" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></span></button>
+</div>
+<p style="margin: 16px 0 0; font-size: 12px; color: #ccc; text-align: center">Try the Account Manager. Choose one of the six sample profiles.</p>
+</section>
+  </main>
+
+  <footer style="display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; border-top: 1px solid #3b315f; padding-top: 16px">
+    <a href="https://github.com/OneForAllLauncher/OneForAllLauncher" target="_blank" rel="noopener">Source on GitHub</a><a href="https://oneforalllauncher.github.io/licenses/NOTICE.txt" target="_blank" rel="noopener">Credits and licenses</a>
+  </footer>
+</div>
+</div>
+<sc-if value="{{ open }}">
+<div style="position: fixed; inset: 0; background: rgba(0,0,0,.7); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 5">
+<div role="dialog" aria-label="{{ title }}" style="width: 244px; box-sizing: content-box; background: #000; color: #fff; border: 1px solid #333; border-radius: 10px; padding: 14px 12px; font-size: 12px">
+<div style="font-weight: 600; margin-bottom: 8px">{{ title }}</div>
+<div style="margin-bottom: 14px">Use the sample account {{ sample }} to preview this sign-in flow.</div>
+<div style="display: flex; gap: 6px"><button type="button" onClick="{{ cancel }}" style="font: inherit; padding: 6px 8px; border-radius: 6px; border: 1px solid #333; background: #141414; color: #fff; cursor: pointer">Cancel</button><button type="button" onClick="{{ confirm }}" style="font: inherit; padding: 6px 8px; border-radius: 6px; border: 1px solid #b18cff; background: #b18cff; color: #140c26; cursor: pointer">Add account</button></div>
+</div></div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1366,"height":768}}'>
+class Component extends DCLogic {
+renderVals() {
+const list = [['liywy', 'Microsoft', 1], ['Liw', 'Offline', 2], ['WholeLottaLiw', 'Ely.by', 0], ['liwwyy', 'OneForAll', 2], ['codex', 'Custom', 3], ['liywy', 'Minecraft Token', 4]];
+const sel = (this.state && this.state.sel !== undefined) ? this.state.sel : 2;
+const out = { name: list[sel][0], type: list[sel][1], skin: (-96 * list[sel][2]) + 'px' };
+list.forEach((a, i) => { out['p' + i] = () => this.setState({ sel: i }); out['b' + i] = i === sel ? '#8a6cd6' : '#222'; out['d' + i] = i === sel; });
+const st = this.state || {};
+const names = ['Add Microsoft', 'Add offline', 'Add Ely.by', 'Add OneForAll', 'Add custom', 'Add Minecraft Token'];
+names.forEach((n, i) => { out['a' + i] = () => this.setState({ add: i }); });
+out.open = st.add !== undefined && st.add !== null;
+out.title = out.open ? names[st.add] : '';
+out.sample = out.open ? list[st.add][0] : '';
+out.cancel = () => this.setState({ add: null });
+out.confirm = () => this.setState({ sel: st.add, add: null });
+return out;
+}
+}
+</script>
+</body>
+</html>
